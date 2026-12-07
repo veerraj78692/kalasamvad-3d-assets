@@ -26,3 +26,4 @@ KALASAMVAD Interactive Cultural Hall.
 ### Art Gallery Collection
 
 - [Paintings and Posters Collection - Game Ready](https://sketchfab.com/3d-models/paintings-and-posters-collection-game-ready-2bc72a05095c485ab7bc09a6b7b78d93) by [Melon Polygons](https://sketchfab.com/Melonpolygons), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Easel with painting](https://sketchfab.com/3d-models/easel-easel-with-painting-449501e5ac704151b2f913649617dc7c) by [Every 3D](https://sketchfab.com/Every_3D), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
