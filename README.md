@@ -22,3 +22,7 @@ KALASAMVAD Interactive Cultural Hall.
 - [3D Wall Bookshelf - LowPoly](https://sketchfab.com/3d-models/3d-wall-bookshelf-lowpoly-699c085ed7f04742a5f7933c8a3d7b56) by [Manix3D](https://sketchfab.com/manix3d), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 - [Antique wooden bookcase - Game model](https://sketchfab.com/3d-models/antique-wooden-bookcase-game-model-75aa9519195647d99cf1e2d4863dbe87) by [Lorenzo Drago](https://sketchfab.com/LorenzoDrago), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+### Art Gallery Collection
+
+- [Paintings and Posters Collection - Game Ready](https://sketchfab.com/3d-models/paintings-and-posters-collection-game-ready-2bc72a05095c485ab7bc09a6b7b78d93) by [Melon Polygons](https://sketchfab.com/Melonpolygons), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
