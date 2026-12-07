@@ -16,3 +16,9 @@ All four models listed above are licensed under
 
 The models are hosted in GLB format for use in the
 KALASAMVAD Interactive Cultural Hall.
+
+### Library Collection
+
+- [3D Wall Bookshelf - LowPoly](https://sketchfab.com/3d-models/3d-wall-bookshelf-lowpoly-699c085ed7f04742a5f7933c8a3d7b56) by [Manix3D](https://sketchfab.com/manix3d), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+- [Antique wooden bookcase - Game model](https://sketchfab.com/3d-models/antique-wooden-bookcase-game-model-75aa9519195647d99cf1e2d4863dbe87) by [Lorenzo Drago](https://sketchfab.com/LorenzoDrago), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
