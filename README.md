@@ -32,3 +32,13 @@ KALASAMVAD Interactive Cultural Hall.
 - [Office - Assets](https://sketchfab.com/3d-models/office-assets-16c1a779bb0a4055a26367741d39e059) by [Evan Petrov](https://sketchfab.com/EvanPetrov), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 - Modifications: Geometry simplification, texture resizing and file optimization for KALASAMVAD V7.0.
+Speaker Vipe Nitro X7 by madebyvipe
+
+Source: https://sketchfab.com/3d-models/speaker-vipe-nitro-x7-f8ad99da408f4211b224ef51f08cee06
+
+License: Creative Commons Attribution 4.0 (CC BY 4.0)
+Marshall Bluetooth Speaker by Windshear_3D
+
+Source: https://sketchfab.com/3d-models/marshall-bluetooth-speaker-c48aa0cc75394a07b5d9a718e23156b8
+
+License: Creative Commons Attribution 4.0 (CC BY 4.0)
